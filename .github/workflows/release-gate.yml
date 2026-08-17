@@ -14,7 +14,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: TDS identity: 24f1002692@ds.study.iitm.ac.in
+      - name: "TDS identity: 24f1002692@ds.study.iitm.ac.in"
         run: echo "identity marker step"
 
       - name: Set up Node
